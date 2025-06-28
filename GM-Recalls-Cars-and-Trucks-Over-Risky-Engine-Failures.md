@@ -23,3 +23,4 @@ In a significant move that has raised concerns among car owners and industry ana
  Sudden loss of power steering and brakes
 
  Increased risk of collision
+ for read more click on these lines;https://autovibezone.blogspot.com/2025/06/gm-recalls-cars-and-trucks-over-risky.html
